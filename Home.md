@@ -14,5 +14,6 @@ Forked repo, made change to readme file, and created pull request.
 4. Upstream
 <br> Upstream created on branches
 <br>
-
+<br>
+An ongoing list of topics that we are learning can be found in the learning.txt file.
 
