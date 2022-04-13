@@ -17,3 +17,19 @@ Forked repo, made change to readme file, and created pull request.
 <br>
 An ongoing list of topics that we are learning can be found in the learning.txt file.
 
+<br>
+What we have learned about Jenkins:
+<br>
+Installing Jenkins and Java8 or Java11<br>
+Creating a new job<br>
+Discarding old builds<br>
+Weather Forecast of project<br>
+Parameterizing the project<br>
+Restricting based on nodes<br>
+Github hooks<br>
+Upstream and downstream builds<br>
+Creating users<br>
+Granting least amount of privileges needed<br>
+Security Matrix<br>
+Project based Security Matrix<br>
+
