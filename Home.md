@@ -18,6 +18,8 @@ Forked repo, made change to readme file, and created pull request.
 An ongoing list of topics that we are learning can be found in the learning.txt file.
 
 <br>
+
+<br>
 What we have learned about Jenkins:
 <br>
 Installing Jenkins and Java8 or Java11<br>
